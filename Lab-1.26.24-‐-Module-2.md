@@ -11,9 +11,12 @@ Questions:
 
 `What is a MAC address and what are its components?`
 Media Access Control Panel. A MAC address starts with the block/vendor ID or the OUI which was given by the manufacture. 
+
 `How to get a MAC address.`
 Use command prompt ipconfig /all and go to Ethernet adapter Ethernet section. And the physical address will be the MAC address. 
+
 `What is Wireshark and how to use it. `
 Network Packet Analyzer. You can use it to track the ping and MAC address of the host computer as well as the router it is pinging. 
+
 `How to find a protocol in Whireshark.`
 search bar and use icmp
