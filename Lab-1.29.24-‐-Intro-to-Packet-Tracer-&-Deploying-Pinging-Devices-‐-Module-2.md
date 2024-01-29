@@ -1,6 +1,12 @@
-Lab 1.29.24 - Module 2
+`Lab 1.29.24 - Module 2`
 
-`Things to consider:`
+
+
+`Things to remember:`
+
+
+
+`Questions:`
 
 How do you deploy workstations and switches in Packet Tracer?
 How do connect these devices with cables?
