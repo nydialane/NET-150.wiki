@@ -5,6 +5,7 @@ In this lab I registered for a Packet Tracer account and got that all set up on 
 `Things to remember:`
 
 Different types of wire
+
 click into PC or ethernet to get more info
 
 Questions:
