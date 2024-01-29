@@ -7,15 +7,16 @@ In this lab I registered for a Packet Tracer account and got that all set up on 
 Different types of wire
 click into PC or ethernet to get more info
 
-`Questions:`
+Questions:
 
-How do you deploy workstations and switches in Packet Tracer?
+`How do you deploy workstations and switches in Packet Tracer?`
 
 Drag and drop them.
 
-How do connect these devices with cables?
+`How do connect these devices with cables?`
 
 You select the cable you would like to use then you click on the computer and the type of connect you want and click the router you're connecting it to then choose the corresponding connection type and all done!
 
-How do you access the command-line terminal on a Packet Tracer PC?
+`How do you access the command-line terminal on a Packet Tracer PC?`
+
 you click into which ever PC you'd like to open the terminal in, then click the desktop tab and there will be an option for a command prompt.
