@@ -2,7 +2,7 @@
 In this lab, we used a VM to ping our default gateway and view the ARP. We used Wireshark within our VM to capture this. We also tried to ping Google but only got a reply from our default gateway/router because that was the first and last hop on the pings route to Google and anything past that is not on our LAN. 
 
 
-To remember:
+`To remember:`
 - section out ARP replies by using "arp" in filter
 - spanning-tree helps to prevent broadcast storms
 - to dump arp cmd prompt "arp -d"
