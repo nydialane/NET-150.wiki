@@ -1,1 +1,6 @@
-Technical Journal.  Make sure to reflect on this lab, your difficulties with it and those new items covered to include configuration specifics of classful subnetting, RIP, Serial Connections and any IOS commands you experimented with.
+Lab 2.26.24 ‐ Classful Subnetting ‐ Module 6
+
+`To Remember:`
+
+* TURN ON ROUTERS
+* 
