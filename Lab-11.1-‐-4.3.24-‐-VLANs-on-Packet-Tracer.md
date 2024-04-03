@@ -4,7 +4,7 @@ In this lab, I used a prebuilt packet tracer lab file that had the setup for a V
 
 `To remember: `
 
-Creating a VLAN:
+_**Creating a VLAN:**_
 
 * open up the switch's interface
 * config tab
@@ -14,7 +14,7 @@ Creating a VLAN:
 * number is in decimal
 * click add once it is filled out
 
-Configuring VLANs:
+_**Configuring VLANs:**_
 
 * open up the switch's interface
 * config tab
@@ -22,7 +22,7 @@ Configuring VLANs:
 * next to 'VLAN' you will see a drop-down
 * chose the VLAN you would like the port to be a part of
 
-Making a trunk (used between switches)(serial):
+_**Making a trunk (used between switches)(serial):**_
 
 * open up the switch's interface
 * config tab
@@ -32,6 +32,6 @@ Making a trunk (used between switches)(serial):
 * next to 'VLAN' you will see a drop-down
 * chose the VLANs you would like to be a part of the switch-to-switch connection
 
-Router on a Stick (ROAS):
+_**Router on a Stick (ROAS):**_
 
 A technique to connect a router with a single physical link to a switch and perform IP routing between VLANs. From the switch's perspective, this physical link is configured as a trunk port allowing all VLANs that are going to be routed.
