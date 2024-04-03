@@ -4,7 +4,7 @@ In this lab, we used a pre-configured Packet tracer file and used it to set up R
 
 `To remember:`
 
-to see the routes currently set-up in a router:
+**to see the routes currently set-up in a router:**
 
 go to CLI
 make sure you're out of config mode by typing 'exit'
@@ -13,5 +13,12 @@ c means it's directly connected
 s means statically connected
 shows the info we put in when making the static route
 
+**to set to RIP v2:**
 
+Config tab
+Click RIP
+Click CLI
+Type "version 2"
+Go back to RIP
+Type in the network address
 
