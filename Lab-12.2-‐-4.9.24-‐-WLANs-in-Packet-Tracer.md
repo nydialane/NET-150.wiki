@@ -2,9 +2,9 @@ Lab 12.2 - 4.9.24 - WLANs in Packet Tracer
 
 In this lab, I dabbled for the first time in WLANs and using wireless routers! I found this concept quite interesting and simple but it also requires good organization. I used a pre-setup packet tracer file that consisted of 3 laptops, a wireless router, a router, and a web server. I had to connect the laptops to the wireless network and configure all the information in the interfaces of both the wired and wireless routers. 
 
-To remember:
+`To remember:`
 
-Configuring a wireless client:
+_**Configuring a wireless client:**_
 
 - Go to desktop
 - PC Wireless app
